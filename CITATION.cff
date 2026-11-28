@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "A Temporally Valid and Clinically Calibrated Machine Learning Framework for Thyroid Cancer Recurrence Prediction"
+authors:
+  - family-names: Pramanik
+    given-names: Anik
+  - family-names: Saha
+    given-names: Arpita
+  - family-names: Haque
+    given-names: MD Imdadul
+  - family-names: Rahman
+    given-names: Md. Sadekur
+  - family-names: Alam
+    given-names: Md Ashraful
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "A Temporally Valid and Clinically Calibrated Machine Learning Framework for Thyroid Cancer Recurrence Prediction"
+  authors:
+    - family-names: Pramanik
+      given-names: Anik
+    - family-names: Saha
+      given-names: Arpita
+    - family-names: Haque
+      given-names: MD Imdadul
+    - family-names: Rahman
+      given-names: Md. Sadekur
+    - family-names: Alam
+      given-names: Md Ashraful
+  collection-title: "2026 29th International Conference on Computer and Information Technology (ICCIT)"
+  conference:
+    name: "IEEE ICCIT 2026"
+    city: "Cox's Bazar"
+    country: BD
+  year: 2026
